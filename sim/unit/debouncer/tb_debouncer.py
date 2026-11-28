@@ -97,6 +97,7 @@ async def test_counter_bounce(dut):
     await cycles(dut, DEBOUNCE_CYCLES - 1)
     assert int(dut.o_data.value) == 1
 
+
 @cocotb.test()
 async def test_in_progress_reset(dut):
     await start_clock(dut)
